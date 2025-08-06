@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Events</title>
+        <style>
+            body{ 
+                color: white;
+            }
+        </style>
+        <link rel="icon" href="starter/img/date.png">
+    </head>
+    <body bgcolor="black">
+        <header>
+            <center>
+                <h1>Upcoming Events 📅</h1>
+                <p>Don't miss any of your important events. Stay updated</p>
+            </center>
+        </header>
+        <main>
+            <hr>
+            <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione autem mollitia perferendis fugit, voluptates recusandae nulla ea excepturi soluta eaque hic dicta doloremque alias cupiditate numquam, consequatur atque placeat nihil repellat voluptatibus cum quo eius iure. Itaque id amet excepturi maxime voluptate consectetur nisi nulla quos eos illo, sed ab rem quidem. Adipisci, laudantium sunt. Velit nihil dolores, debitis ipsa soluta vero tempore? Doloremque, aspernatur? Officiis eius repellendus saepe rem nostrum atque, dignissimos numquam eveniet! Harum expedita tenetur odio error voluptatum laborum, asperiores ducimus culpa, quia officiis dolorem qui repudiandae dignissimos architecto distinctio perspiciatis est minima. Veniam accusantium pariatur cupiditate?
+            </p>
+            <center>
+                <img src="starter/img/event1.png" alt="event1">
+                <h1>Photo gallery event</h1>
+                <h2>Free entry | Free food | pets are not allowed </h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquid cupiditate repellendus consequuntur facilis eos ad qui necessitatibus perferendis aliquam minus, animi, laborum recusandae, explicabo tempore reprehenderit rerum amet saepe consequatur?</p>
+            </center>
+            <center>
+                <img src="starter/img/event2.png" alt="event2">
+                <h2>
+                    <a href="https://www.myntra.com/">Fashion store</a>
+                </h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat sit cum vel facere ex iste corporis, repellat et libero, consequuntur enim. Laudantium, reprehenderit deserunt itaque tempore at sed nihil magnam natus laboriosam amet doloremque cupiditate delectus fuga esse libero fugiat eaque quis. Nostrum iure quam alias inventore sint quos in natus assumenda eaque maxime consequuntur culpa ducimus hic repellat minus impedit saepe, porro exercitationem itaque deleniti provident totam quisquam quibusdam explicabo. Labore adipisci consequatur eaque sequi voluptas amet sint, rerum, tenetur similique molestiae dicta architecto et harum. Illum quos voluptatibus culpa tempora sequi in illo rem libero corporis suscipit. Veniam.</p>
+            </center>
+        <hr>
+        </main>
+        <footer>
+            <center>
+                <h2>Contact Details</h2>
+                <h4>6388578481 | 1,Thiruvalluvar street</h4>
+                <h4>Hi@gmail.com</h4>
+            </center>
+        </footer>
+
+    </body>
+</html>
